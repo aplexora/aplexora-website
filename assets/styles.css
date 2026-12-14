@@ -20,7 +20,7 @@
 
 .form-status{display:none;border-radius:16px;padding:14px 16px;margin:0 0 16px;font-weight:700;line-height:1.5}.form-status--success{background:#e7f7f1;border:1px solid #b9e7d5;color:#176a4b}.form-status--error{background:#fff0ee;border:1px solid #f0c6c0;color:#a53a2d}.contact-form button:disabled{opacity:.7;cursor:wait}
 
-[data-fs-success]:not(:empty),[data-fs-error]:not(:empty){display:block}.gmail-link:after{content:" ↗";font-size:.82em}
+#form-success:not(:empty),#form-error:not(:empty){display:block}.gmail-link:after{content:" ↗";font-size:.82em}
 
 /* Contact form: reliable anchor position and narrow-screen layout */
 #contact-form{scroll-margin-top:110px}
