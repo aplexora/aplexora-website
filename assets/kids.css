@@ -178,3 +178,9 @@
 #faithbooks{scroll-margin-top:110px}
 @media(max-width:480px){.kids-feature__ebook{align-items:stretch}.kids-feature__ebook-link{width:100%}}
 @media(prefers-reduced-motion:reduce){.kids-feature__ebook-link{transition:none}}
+
+
+/* Collection reset: a calm, book-free welcome while new titles are prepared. */
+.kids-refresh-brand{display:flex;align-items:center;justify-content:center;min-height:360px}
+.kids-refresh-brand img{display:block;width:min(100%,360px);height:auto;border-radius:32px}
+@media(max-width:940px){.kids-refresh-brand{min-height:240px}.kids-refresh-brand img{width:260px}}
