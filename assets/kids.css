@@ -184,3 +184,14 @@
 .kids-refresh-brand{display:flex;align-items:center;justify-content:center;min-height:360px}
 .kids-refresh-brand img{display:block;width:min(100%,360px);height:auto;border-radius:32px}
 @media(max-width:940px){.kids-refresh-brand{min-height:240px}.kids-refresh-brand img{width:260px}}
+
+/* Original Aplexora Kids vector identity. */
+.kids-hero{background:radial-gradient(circle at 92% 5%,#ffe9ce,transparent 36%),radial-gradient(circle at 3% 93%,#d9f1ed,transparent 40%),#fffdf8;padding:70px 0 80px}
+.kids-hero__inner{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,5vw,76px)}
+.kids-hero h1 span{color:#008e8b}
+.kids-hero .kids-eyebrow{color:#007b7a}
+.kids-hero .kids-tags span{color:#275c65;border-color:#d8e8e2}
+.kids-brand-art{display:flex;align-items:center;justify-content:center;min-width:0;padding:12px 0}
+.kids-brand-art img{display:block;width:min(100%,410px);height:auto}
+@media(max-width:940px){.kids-hero__inner{grid-template-columns:1fr;gap:30px}.kids-brand-art{padding:0 0 10px}.kids-brand-art img{width:min(80vw,320px)}}
+@media(max-width:480px){.kids-hero{padding:48px 0 56px}.kids-brand-art img{width:min(78vw,285px)}}
