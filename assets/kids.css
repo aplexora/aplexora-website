@@ -195,3 +195,21 @@
 .kids-brand-art img{display:block;width:min(100%,410px);height:auto}
 @media(max-width:940px){.kids-hero__inner{grid-template-columns:1fr;gap:30px}.kids-brand-art{padding:0 0 10px}.kids-brand-art img{width:min(80vw,320px)}}
 @media(max-width:480px){.kids-hero{padding:48px 0 56px}.kids-brand-art img{width:min(78vw,285px)}}
+
+/* Matching cards for the newly published unicorn and mermaid editions. */
+.kids-feature-section--unicorn{background:linear-gradient(145deg,#edf7ff 0%,#fffdf4 60%,#f3fbff 100%)}
+.kids-feature-section--unicorn .kids-feature{border-color:#dae7f2}
+.kids-feature-section--unicorn .kids-feature__visual{background:radial-gradient(circle at 25% 17%,#fff3b5,transparent 43%),linear-gradient(145deg,#cceffc,#eaf7ff 58%,#d8f0ed)}
+.kids-feature-section--unicorn .kids-feature__eyebrow,.kids-feature-section--unicorn .kids-feature__subtitle{color:#22667e}
+.kids-feature-section--unicorn .kids-feature__chips span{background:#edf6ff;color:#2b607b}
+.kids-feature-section--unicorn .kids-feature__buy{background:#1d6680}
+.kids-feature-section--unicorn .kids-feature__buy:hover{background:#124a62}
+.kids-feature-section--mermaid{background:linear-gradient(145deg,#effcfc 0%,#fff9ef 57%,#f5f3ff 100%)}
+.kids-feature-section--mermaid .kids-feature{border-color:#d8e9ec}
+.kids-feature-section--mermaid .kids-feature__visual{background:radial-gradient(circle at 75% 18%,#fff3ba,transparent 43%),linear-gradient(145deg,#c9f1f2,#e6f8fc 58%,#e5e1f8)}
+.kids-feature-section--mermaid .kids-feature__eyebrow,.kids-feature-section--mermaid .kids-feature__subtitle{color:#176d75}
+.kids-feature-section--mermaid .kids-feature__chips span{background:#eaf9f7;color:#246a6e}
+.kids-feature-section--mermaid .kids-feature__buy{background:#176e73}
+.kids-feature-section--mermaid .kids-feature__buy:hover{background:#105156}
+.kids-feature__guide-note{font-size:.83rem!important;margin-top:14px!important}
+#unicorn-color-guide,#mermaid-color-guide{scroll-margin-top:110px}
