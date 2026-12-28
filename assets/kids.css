@@ -213,3 +213,13 @@
 .kids-feature-section--mermaid .kids-feature__buy:hover{background:#105156}
 .kids-feature__guide-note{font-size:.83rem!important;margin-top:14px!important}
 #unicorn-color-guide,#mermaid-color-guide{scroll-margin-top:110px}
+
+/* Little Bird Friends uses the shared book-card layout. */
+.kids-feature-section--birds{background:linear-gradient(145deg,#fff9ed 0%,#f5fbef 58%,#fffdf7 100%)}
+.kids-feature-section--birds .kids-feature{border-color:#e2e8d5}
+.kids-feature-section--birds .kids-feature__visual{background:radial-gradient(circle at 25% 17%,#fff0b8,transparent 44%),linear-gradient(145deg,#e1f0d6,#fff4db 58%,#e8f2df)}
+.kids-feature-section--birds .kids-feature__eyebrow,.kids-feature-section--birds .kids-feature__subtitle{color:#496a34}
+.kids-feature-section--birds .kids-feature__chips span{background:#f1f7e9;color:#4c6734}
+.kids-feature-section--birds .kids-feature__buy{background:#48682f}
+.kids-feature-section--birds .kids-feature__buy:hover{background:#334f20}
+#bird-color-guide{scroll-margin-top:110px}
